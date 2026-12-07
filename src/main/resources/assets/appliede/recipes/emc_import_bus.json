@@ -1,0 +1,30 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    " A ",
+    "ITI",
+    "DSD"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:annihilation_core"
+    },
+    "I": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    },
+    "T": {
+      "item": "projecte:item.pe_transmutation_tablet"
+    },
+    "D": {
+      "item": "projecte:item.pe_matter", "data": 0
+    },
+    "S": {
+      "item": "minecraft:sticky_piston"
+    }
+  },
+  "result": {
+    "item": "appliede:emc_import_bus",
+    "count": 1
+  }
+}

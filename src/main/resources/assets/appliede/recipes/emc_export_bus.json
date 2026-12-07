@@ -1,0 +1,30 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "IFI",
+    "DTD",
+    " P "
+  ],
+  "key": {
+    "I": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    },
+    "F": {
+      "item": "ae2:formation_core"
+    },
+    "D": {
+      "item": "projecte:item.pe_matter", "data": 0
+    },
+    "T": {
+      "item": "projecte:item.pe_transmutation_tablet"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    }
+  },
+  "result": {
+    "item": "appliede:emc_export_bus",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.kleinblue.appliede.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "CraftingTreeNodeMixin",
+    "ContainerMEStorageMixin",
+    "ContainerTitleMixin",
+    "AttachCapabilitiesEventAccessor",
+    "TransmutationOfflineMixin",
+    "NoLimitsReserveHandlerMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "normal": {
+      "model": "appliede:emc_interface"
+    },
+    "inventory": {
+      "model": "appliede:item/emc_interface"
+    }
+  }
+}

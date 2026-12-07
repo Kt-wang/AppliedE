@@ -1,0 +1,48 @@
+{
+  "includes": ["../terminals/terminal.json"],
+  "slots": {
+    "APPLIEDE_UNLEARN": {
+      "left": 71,
+      "bottom": 120
+    },
+    "APPLIEDE_TRANSMUTE": {
+      "left": 89,
+      "bottom": 120
+    }
+  },
+  "text": {
+    "terminal_title": {
+      "text": { "translate": "gui.appliede.terminal" },
+      "position": { "left": 8, "bottom": 132 }
+    },
+    "learned": {
+      "text": { "translate": "gui.appliede.learned" },
+      "color": "MUTED_TEXT_COLOR",
+      "position": { "left": 8, "bottom": 114 }
+    },
+    "unlearned": {
+      "text": { "translate": "gui.appliede.unlearned" },
+      "color": "MUTED_TEXT_COLOR",
+      "position": { "left": 8, "bottom": 114 }
+    }
+  },
+  "terminalStyle": {
+    "header": { "texture": "guis/appliede/terminal.png", "srcRect": [0, 0, 195, 17] },
+    "firstRow": { "texture": "guis/appliede/terminal.png", "srcRect": [0, 17, 195, 18] },
+    "row": { "texture": "guis/appliede/terminal.png", "srcRect": [0, 35, 195, 18] },
+    "lastRow": { "texture": "guis/appliede/terminal.png", "srcRect": [0, 53, 195, 18] },
+    "bottom": { "texture": "guis/appliede/terminal.png", "srcRect": [0, 71, 195, 136] },
+    "slotsPerRow": 9,
+    "supportsAutoCrafting": true
+  },
+  "widgets": {
+    "toggleShiftToTransmute": {
+      "left": 116,
+      "bottom": 122
+    },
+    "learnAllItems": {
+      "left": 134,
+      "bottom": 122
+    }
+  }
+}

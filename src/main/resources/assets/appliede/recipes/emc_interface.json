@@ -1,0 +1,27 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ITI",
+    "A F",
+    "ITI"
+  ],
+  "key": {
+    "I": {
+      "type": "forge:ore_dict",
+      "ore": "ingotIron"
+    },
+    "T": {
+      "item": "projecte:item.pe_transmutation_tablet"
+    },
+    "A": {
+      "item": "ae2:annihilation_core"
+    },
+    "F": {
+      "item": "ae2:formation_core"
+    }
+  },
+  "result": {
+    "item": "appliede:emc_interface",
+    "count": 1
+  }
+}
