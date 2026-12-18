@@ -136,6 +136,9 @@ tokenEnvoy {
 }
 
 jar {
+    from(files('LICENSE', 'ASSETS-LICENSE.md')) {
+        into 'META-INF/appliede'
+    }
     manifest {
         attributes 'MixinConfigs': 'mixins.appliede.json'
         if (accessTransformerNames) {
